@@ -50,11 +50,11 @@ docs                          现场联调手册
 默认配置为模拟相机、模拟视觉和模拟 PLC，可先在没有硬件时启动：
 
 ```powershell
-Set-Location 'D:\正运动控制\study\WasherInspection_Codex'
-dotnet restore .\WasherInspectionCodex.sln
-dotnet build .\WasherInspectionCodex.sln -c Release
-dotnet test .\WasherInspection.Tests\WasherInspectionCodex.Tests.csproj -c Release
-dotnet run --project .\WasherInspection.UI\WasherInspectionCodex.UI.csproj
+Set-Location 'D:\正运动控制\study\WasherInspection'
+dotnet restore .\WasherInspection.sln
+dotnet build .\WasherInspection.sln -c Release
+dotnet test .\WasherInspection.Tests\WasherInspection.Tests.csproj -c Release
+dotnet run --project .\WasherInspection.UI\WasherInspection.UI.csproj
 ```
 
 打开软件后，连接相机与 PLC（模拟模式下由软件提供），启动自动检测，再通过界面模拟触发检查流程。默认模拟图像用于验证软件流程，不代表真实产线检测效果。
@@ -85,7 +85,7 @@ dotnet run --project .\WasherInspection.UI\WasherInspectionCodex.UI.csproj
 
 - 默认运行配置：`WasherInspection.UI/appsettings.json`
 - 硬件配置示例：`WasherInspection.UI/appsettings.hardware.example.json`
-- 本机覆盖配置：`appsettings.local.json`（不应提交到仓库）
+- 本机覆盖配置：`appsettings.local.json`
 - SQLite、图像和日志路径可在 App/Storage 配置中调整
 - SQL Server 初始化脚本：[`Database/Initialize.sql`](Database/Initialize.sql)
 - SQLite 初始化脚本：[`Database/InitializeSqlite.sql`](Database/InitializeSqlite.sql)
