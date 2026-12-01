@@ -1,0 +1,77 @@
+<Window x:Class="WasherInspectionCodex.UI.VisionSettingsWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="检测参数设置" Width="520" Height="680" ResizeMode="CanResize"
+        WindowStartupLocation="CenterOwner" Background="#F4F6F8" FontFamily="Microsoft YaHei UI">
+    <Grid Margin="12">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+        <ScrollViewer VerticalScrollBarVisibility="Auto">
+            <StackPanel>
+                <TextBlock Text="参数单位为像素；现场光源、镜头或样品变化后必须重新验证。" Foreground="#C25B00" TextWrapping="Wrap" Margin="4,4,4,10"/>
+                <GroupBox Header="长度标定" Padding="8">
+                    <StackPanel>
+                        <TextBlock Text="标定比例 (px/mm)，通过主界面的‘图像标定’自动计算；0 表示未标定。"
+                                   TextWrapping="Wrap" Margin="2,2,2,4"/>
+                        <TextBox x:Name="PixelsPerMillimeterBox"/>
+                    </StackPanel>
+                </GroupBox>
+                <GroupBox Header="模板匹配" Padding="8">
+                    <Grid>
+                        <Grid.ColumnDefinitions><ColumnDefinition/><ColumnDefinition/></Grid.ColumnDefinitions>
+                        <Grid.RowDefinitions>
+                            <RowDefinition Height="Auto"/><RowDefinition Height="Auto"/><RowDefinition Height="Auto"/><RowDefinition Height="Auto"/>
+                        </Grid.RowDefinitions>
+                        <StackPanel><TextBlock Text="最低匹配分"/><TextBox x:Name="MatchScoreBox"/></StackPanel>
+                        <StackPanel Grid.Column="1"><TextBlock Text="期望数量"/><TextBox x:Name="ExpectedCountBox"/></StackPanel>
+                        <StackPanel Grid.Row="1"><TextBlock Text="角度起点 (°)"/><TextBox x:Name="AngleStartBox"/></StackPanel>
+                        <StackPanel Grid.Row="1" Grid.Column="1"><TextBlock Text="角度范围 (°)"/><TextBox x:Name="AngleExtentBox"/></StackPanel>
+                        <StackPanel Grid.Row="2"><TextBlock Text="最大匹配数 (0=全部)"/><TextBox x:Name="MaximumMatchesBox"/></StackPanel>
+                        <StackPanel Grid.Row="2" Grid.Column="1"><TextBlock Text="最大重叠"/><TextBox x:Name="MaximumOverlapBox"/></StackPanel>
+                        <StackPanel Grid.Row="3"><TextBlock Text="最小缩放比例"/><TextBox x:Name="ScaleMinimumBox"/></StackPanel>
+                        <StackPanel Grid.Row="3" Grid.Column="1"><TextBlock Text="最大缩放比例"/><TextBox x:Name="ScaleMaximumBox"/></StackPanel>
+                    </Grid>
+                </GroupBox>
+                <GroupBox Header="螺母内圆周长" Padding="8">
+                    <Grid>
+                        <Grid.ColumnDefinitions><ColumnDefinition/><ColumnDefinition/></Grid.ColumnDefinitions>
+                        <Grid.RowDefinitions>
+                            <RowDefinition Height="Auto"/><RowDefinition Height="Auto"/><RowDefinition Height="Auto"/><RowDefinition Height="Auto"/><RowDefinition Height="Auto"/>
+                        </Grid.RowDefinitions>
+                        <StackPanel><TextBlock x:Name="CircumferenceMinLabel" Text="内圆周长下限(px)"/><TextBox x:Name="CircumferenceMinBox"/></StackPanel>
+                        <StackPanel Grid.Column="1"><TextBlock x:Name="CircumferenceMaxLabel" Text="内圆周长上限(px)"/><TextBox x:Name="CircumferenceMaxBox"/></StackPanel>
+                        <StackPanel Grid.Row="1"><TextBlock Text="内孔灰度下限"/><TextBox x:Name="HoleThresholdMinBox"/></StackPanel>
+                        <StackPanel Grid.Row="1" Grid.Column="1"><TextBlock Text="内孔灰度上限"/><TextBox x:Name="HoleThresholdMaxBox"/></StackPanel>
+                        <StackPanel Grid.Row="2"><TextBlock Text="内孔面积下限"/><TextBox x:Name="HoleAreaMinBox"/></StackPanel>
+                        <StackPanel Grid.Row="2" Grid.Column="1"><TextBlock Text="内孔面积上限"/><TextBox x:Name="HoleAreaMaxBox"/></StackPanel>
+                        <StackPanel Grid.Row="3"><TextBlock Text="内孔最小圆度"/><TextBox x:Name="HoleCircularityBox"/></StackPanel>
+                        <StackPanel Grid.Row="3" Grid.Column="1"><TextBlock Text="中心允许偏差(px)"/><TextBox x:Name="HoleCenterToleranceBox"/></StackPanel>
+                        <StackPanel Grid.Row="4"><TextBlock Text="内孔搜索半径(px)"/><TextBox x:Name="HoleSearchRadiusBox"/></StackPanel>
+                        <StackPanel Grid.Row="4" Grid.Column="1"><TextBlock Text="螺母表面半径(px)"/><TextBox x:Name="NutSurfaceRadiusBox"/></StackPanel>
+                    </Grid>
+                </GroupBox>
+                <GroupBox Header="划痕检测" Padding="8">
+                    <Grid>
+                        <Grid.ColumnDefinitions><ColumnDefinition/><ColumnDefinition/></Grid.ColumnDefinitions>
+                        <Grid.RowDefinitions>
+                            <RowDefinition Height="Auto"/><RowDefinition Height="Auto"/><RowDefinition Height="Auto"/><RowDefinition Height="Auto"/>
+                        </Grid.RowDefinitions>
+                        <StackPanel><TextBlock Text="灵敏度"/><TextBox x:Name="ScratchSensitivityBox"/></StackPanel>
+                        <StackPanel Grid.Column="1"><TextBlock Text="最小面积"/><TextBox x:Name="ScratchAreaBox"/></StackPanel>
+                        <StackPanel Grid.Row="1"><TextBlock Text="最小各向异性"/><TextBox x:Name="ScratchAnisometryBox"/></StackPanel>
+                        <StackPanel Grid.Row="1" Grid.Column="1"><TextBlock Text="划痕闭运算半径"/><TextBox x:Name="ErosionRadiusBox"/></StackPanel>
+                        <StackPanel Grid.Row="2"><TextBlock Text="均值窗口 (奇数)"/><TextBox x:Name="MeanWindowBox"/></StackPanel>
+                        <StackPanel Grid.Row="2" Grid.Column="1"><TextBlock Text="内孔边缘排除宽度"/><TextBox x:Name="ScratchInnerMarginBox"/></StackPanel>
+                        <StackPanel Grid.Row="3"><TextBlock Text="外轮廓排除宽度"/><TextBox x:Name="ScratchOuterMarginBox"/></StackPanel>
+                    </Grid>
+                </GroupBox>
+            </StackPanel>
+        </ScrollViewer>
+        <StackPanel Grid.Row="1" Orientation="Horizontal" HorizontalAlignment="Right" Margin="0,10,0,0">
+            <Button Content="应用" Width="90" Margin="4" Padding="8,5" Click="Apply_Click"/>
+            <Button Content="取消" Width="90" Margin="4" Padding="8,5" Click="Cancel_Click"/>
+        </StackPanel>
+    </Grid>
+</Window>

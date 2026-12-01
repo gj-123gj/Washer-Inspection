@@ -1,0 +1,58 @@
+
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WasherInspectionCodex.UI", "WasherInspection.UI\WasherInspectionCodex.UI.csproj", "{750B85C3-7298-482B-94DC-E3E219A2E08C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WasherInspectionCodex.Core", "WasherInspection.Core\WasherInspectionCodex.Core.csproj", "{75F471DA-6BC8-475C-8C3A-B7887683D8F0}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WasherInspectionCodex.Devices", "WasherInspection.Devices\WasherInspectionCodex.Devices.csproj", "{E2D6E78A-D894-48E5-83DD-7563DE6BDFB2}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WasherInspectionCodex.Vision", "WasherInspection.Vision\WasherInspectionCodex.Vision.csproj", "{256E2306-F405-41CA-B5F4-53FF1E4C8571}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WasherInspectionCodex.Application", "WasherInspection.Application\WasherInspectionCodex.Application.csproj", "{206AF735-0ED9-42C4-B746-B7F52A1D706E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WasherInspectionCodex.Persistence", "WasherInspection.Persistence\WasherInspectionCodex.Persistence.csproj", "{883E37D8-E20A-4733-97B0-72C3309E44DB}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WasherInspectionCodex.Tests", "WasherInspection.Tests\WasherInspectionCodex.Tests.csproj", "{5E8866AD-7896-437B-B2D0-EB64DF15C0AB}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Release|x64 = Release|x64
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{75F471DA-6BC8-475C-8C3A-B7887683D8F0}.Debug|x64.ActiveCfg = Debug|x64
+		{75F471DA-6BC8-475C-8C3A-B7887683D8F0}.Debug|x64.Build.0 = Debug|x64
+		{75F471DA-6BC8-475C-8C3A-B7887683D8F0}.Release|x64.ActiveCfg = Release|x64
+		{75F471DA-6BC8-475C-8C3A-B7887683D8F0}.Release|x64.Build.0 = Release|x64
+		{E2D6E78A-D894-48E5-83DD-7563DE6BDFB2}.Debug|x64.ActiveCfg = Debug|x64
+		{E2D6E78A-D894-48E5-83DD-7563DE6BDFB2}.Debug|x64.Build.0 = Debug|x64
+		{E2D6E78A-D894-48E5-83DD-7563DE6BDFB2}.Release|x64.ActiveCfg = Release|x64
+		{E2D6E78A-D894-48E5-83DD-7563DE6BDFB2}.Release|x64.Build.0 = Release|x64
+		{256E2306-F405-41CA-B5F4-53FF1E4C8571}.Debug|x64.ActiveCfg = Debug|x64
+		{256E2306-F405-41CA-B5F4-53FF1E4C8571}.Debug|x64.Build.0 = Debug|x64
+		{256E2306-F405-41CA-B5F4-53FF1E4C8571}.Release|x64.ActiveCfg = Release|x64
+		{256E2306-F405-41CA-B5F4-53FF1E4C8571}.Release|x64.Build.0 = Release|x64
+		{206AF735-0ED9-42C4-B746-B7F52A1D706E}.Debug|x64.ActiveCfg = Debug|x64
+		{206AF735-0ED9-42C4-B746-B7F52A1D706E}.Debug|x64.Build.0 = Debug|x64
+		{206AF735-0ED9-42C4-B746-B7F52A1D706E}.Release|x64.ActiveCfg = Release|x64
+		{206AF735-0ED9-42C4-B746-B7F52A1D706E}.Release|x64.Build.0 = Release|x64
+		{883E37D8-E20A-4733-97B0-72C3309E44DB}.Debug|x64.ActiveCfg = Debug|x64
+		{883E37D8-E20A-4733-97B0-72C3309E44DB}.Debug|x64.Build.0 = Debug|x64
+		{883E37D8-E20A-4733-97B0-72C3309E44DB}.Release|x64.ActiveCfg = Release|x64
+		{883E37D8-E20A-4733-97B0-72C3309E44DB}.Release|x64.Build.0 = Release|x64
+		{750B85C3-7298-482B-94DC-E3E219A2E08C}.Debug|x64.ActiveCfg = Debug|x64
+		{750B85C3-7298-482B-94DC-E3E219A2E08C}.Debug|x64.Build.0 = Debug|x64
+		{750B85C3-7298-482B-94DC-E3E219A2E08C}.Release|x64.ActiveCfg = Release|x64
+		{750B85C3-7298-482B-94DC-E3E219A2E08C}.Release|x64.Build.0 = Release|x64
+		{5E8866AD-7896-437B-B2D0-EB64DF15C0AB}.Debug|x64.ActiveCfg = Debug|x64
+		{5E8866AD-7896-437B-B2D0-EB64DF15C0AB}.Debug|x64.Build.0 = Debug|x64
+		{5E8866AD-7896-437B-B2D0-EB64DF15C0AB}.Release|x64.ActiveCfg = Release|x64
+		{5E8866AD-7896-437B-B2D0-EB64DF15C0AB}.Release|x64.Build.0 = Release|x64
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

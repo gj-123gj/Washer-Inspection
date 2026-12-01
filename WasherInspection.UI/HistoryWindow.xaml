@@ -1,0 +1,34 @@
+<Window x:Class="WasherInspectionCodex.UI.HistoryWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="检测历史与统计" Width="1050" Height="620" WindowStartupLocation="CenterOwner"
+        Background="#F4F6F8" FontFamily="Microsoft YaHei UI" Loaded="Window_Loaded">
+    <Grid Margin="12">
+        <Grid.RowDefinitions><RowDefinition Height="Auto"/><RowDefinition Height="Auto"/><RowDefinition Height="*"/></Grid.RowDefinitions>
+        <WrapPanel>
+            <TextBlock Text="产品号" VerticalAlignment="Center"/><TextBox x:Name="ProductBox" Width="100" Margin="5"/>
+            <TextBlock Text="结果" VerticalAlignment="Center" Margin="10,0,0,0"/>
+            <ComboBox x:Name="VerdictBox" Width="100" Margin="5">
+                <ComboBoxItem Content="全部" IsSelected="True"/><ComboBoxItem Content="OK"/><ComboBoxItem Content="NG"/><ComboBoxItem Content="异常"/>
+            </ComboBox>
+            <Button Content="查询" Padding="16,5" Margin="5" Click="Query_Click"/>
+        </WrapPanel>
+        <Border Grid.Row="1" Background="White" BorderBrush="#CDD5DE" BorderThickness="1" Padding="10" Margin="0,6">
+            <TextBlock x:Name="StatisticsText" FontSize="15"/>
+        </Border>
+        <DataGrid x:Name="HistoryGrid" Grid.Row="2" AutoGenerateColumns="False" IsReadOnly="True" CanUserAddRows="False"
+                  RowHeaderWidth="0" MouseDoubleClick="HistoryGrid_MouseDoubleClick">
+            <DataGrid.Columns>
+                <DataGridTextColumn Header="时间" Binding="{Binding InspectionTime, StringFormat=yyyy-MM-dd HH:mm:ss.fff}" Width="175"/>
+                <DataGridTextColumn Header="产品号" Binding="{Binding ProductNumber}" Width="90"/>
+                <DataGridTextColumn Header="结果" Binding="{Binding Verdict}" Width="75"/>
+                <DataGridTextColumn Header="错误码" Binding="{Binding ErrorCode}" Width="75"/>
+                <DataGridTextColumn Header="耗时(ms)" Binding="{Binding ElapsedMilliseconds, StringFormat=F1}" Width="90"/>
+                <DataGridTextColumn Header="螺母数" Binding="{Binding NutCount}" Width="75"/>
+                <DataGridTextColumn Header="平均内圆周长(mm)" Binding="{Binding InnerCircumferenceMillimeters, StringFormat=F3}" Width="145"/>
+                <DataGridTextColumn Header="划痕" Binding="{Binding ScratchCount}" Width="65"/>
+                <DataGridTextColumn Header="图片路径（双击打开）" Binding="{Binding ImagePath}" Width="*"/>
+            </DataGrid.Columns>
+        </DataGrid>
+    </Grid>
+</Window>

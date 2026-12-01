@@ -1,0 +1,11 @@
+[
+  {
+    "Name": "WasherInspectionCodex.UI",
+    "Projects": [
+      {
+        "Path": "WasherInspection.UI\\WasherInspectionCodex.UI.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

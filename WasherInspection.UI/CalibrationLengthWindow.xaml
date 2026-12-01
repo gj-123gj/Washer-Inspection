@@ -1,0 +1,21 @@
+<Window x:Class="WasherInspectionCodex.UI.CalibrationLengthWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="图像长度标定" Width="420" Height="245" ResizeMode="NoResize"
+        WindowStartupLocation="CenterOwner" Background="#F4F6F8" FontFamily="Microsoft YaHei UI">
+    <Grid Margin="16">
+        <Grid.RowDefinitions><RowDefinition Height="*"/><RowDefinition Height="Auto"/></Grid.RowDefinitions>
+        <StackPanel>
+            <TextBlock Text="把有已知尺寸的标定尺、量块或标准环放在螺母所在平面。冻结图像后，在图像中沿已知长度画线。"
+                       TextWrapping="Wrap" Margin="2,2,2,10"/>
+            <TextBlock Text="所画线段的实际长度（mm）"/>
+            <TextBox x:Name="KnownLengthBox" Text="10"/>
+            <TextBlock Text="请尽量使用较长的已知尺寸，并将标定件放在与螺母相同的高度和视野位置。"
+                       Foreground="#A34A00" TextWrapping="Wrap" Margin="2,6,2,2"/>
+        </StackPanel>
+        <StackPanel Grid.Row="1" Orientation="Horizontal" HorizontalAlignment="Right">
+            <Button Content="开始画线" Width="100" Margin="4" Padding="8,5" IsDefault="True" Click="Accept_Click"/>
+            <Button Content="取消" Width="80" Margin="4" Padding="8,5" IsCancel="True"/>
+        </StackPanel>
+    </Grid>
+</Window>
